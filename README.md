@@ -1,5 +1,7 @@
 # kfz-bewertung
 
+<!-- codemap:kosten -->[![KI-Kosten](https://github.com/Netdoc64/kfz-bewertung/raw/zaehler/kosten.svg)](https://github.com/Netdoc64/kfz-bewertung/blob/zaehler/kosten.json)
+
 Autonome Fahrzeugbewertung für Kundenanfragen auf Basis von mobile.de-Vergleichsinseraten,
 mit Admin-Freigabe und Ankaufsabwicklung. Plan und Randfälle: [PLAN.md](PLAN.md),
 Regeln für Änderungen: [CLAUDE.md](CLAUDE.md).
